@@ -54,6 +54,9 @@ importers:
       '@vitejs/plugin-react':
         specifier: ^6.0.1
         version: 6.3.1(vite@8.4.1(@types/node@22.20.7)(jiti@2.7.0))
+      daisyui:
+        specifier: ^5.8.3
+        version: 5.8.3
       typescript:
         specifier: ^6.0.2
         version: 6.0.3
@@ -749,6 +752,9 @@ packages:
 
   csstype@3.2.4:
     resolution: {integrity: sha512-PoKaoPzQapnEoqUSnHx1u6W6ku8CVEgKsnpmmzU3m1nwkidpPBQ8V/Zq2+bWNrsOKoKLwTGdbx6xF7BXP1zLVQ==}
+
+  daisyui@5.8.3:
+    resolution: {integrity: sha512-BCMsfKOgxxYWt4tYezGkn9VR/4IUqtnPFRSBvBjavI3n8sfk2t0CE1oGk4yQJSsd5x6beT1oGZt/WUvVeEP40g==}
 
   debug@4.4.3:
     resolution: {integrity: sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==}
@@ -1731,6 +1737,8 @@ snapshots:
   cookie-es@3.1.1: {}
 
   csstype@3.2.4: {}
+
+  daisyui@5.8.3: {}
 
   debug@4.4.3:
     dependencies:
