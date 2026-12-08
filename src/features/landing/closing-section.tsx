@@ -16,9 +16,12 @@ export function ClosingSection() {
 				<p className="mx-auto mt-6 max-w-xl text-lg leading-relaxed text-base-content/75">
 					{copy.closing.body[locale]}
 				</p>
-				<div className="mt-10">
+				<div className="mt-10 flex flex-wrap justify-center gap-3">
 					<a href="#episodes" className="btn btn-primary px-8">
 						{copy.closing.primary[locale]}
+					</a>
+					<a href="https://www.youtube.com/@OutrosMundosOficial" target="_blank" rel="noreferrer" className="btn btn-outline border-base-content/25 px-8">
+						{copy.guests.youtubeLabel[locale]}
 					</a>
 				</div>
 				<p className="mt-8 text-sm tracking-wide text-base-content/55">

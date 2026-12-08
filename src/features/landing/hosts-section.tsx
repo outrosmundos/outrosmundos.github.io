@@ -1,5 +1,4 @@
 import { copy } from '#/features/landing/copy';
-import { HostPortrait } from '#/features/landing/host-portrait';
 import { hosts } from '#/features/landing/hosts';
 import { useLocale } from '#/features/landing/locale';
 import { SectionShell } from '#/features/landing/section-shell';
@@ -21,10 +20,47 @@ export function HostsSection() {
 				</p>
 			</div>
 
-			<div className="mt-16 grid gap-6 sm:grid-cols-2 lg:gap-10">
-				{hosts.map((host) => (
-					<HostPortrait key={host.id} host={host} locale={locale} />
-				))}
+			<div className="mt-16 grid gap-6 sm:grid-cols-2 lg:gap-8">
+				{hosts.map((host, index) => {
+					const profile = copy.hosts.profiles[index];
+					return (
+						<article
+							key={host.id}
+							className="overflow-hidden border border-base-content/10 bg-base-200"
+						>
+							<div className="relative aspect-[16/10] overflow-hidden bg-neutral">
+								<img
+									src={host.image}
+									alt={host.name}
+									loading="lazy"
+									decoding="async"
+									className="h-full w-full object-cover"
+									style={{
+										objectPosition: host.objectPosition,
+										transform: `scale(${host.scale})`,
+									}}
+								/>
+								<div className="absolute inset-0 bg-gradient-to-t from-black/55 to-transparent" />
+								<div className="absolute inset-x-0 bottom-0 flex items-end justify-between p-5 md:p-7">
+									<p className="font-serif text-3xl text-white md:text-4xl">
+										{host.name}
+									</p>
+									<span className="text-[10px] tracking-[0.2em] text-white/75 uppercase">
+										{host.role[locale]}
+									</span>
+								</div>
+							</div>
+							<div className="p-6 md:p-8">
+								<p className="section-eyebrow">
+									{profile.role[locale]}
+								</p>
+								<p className="mt-4 text-sm leading-relaxed text-base-content/65 md:text-base">
+									{profile.bio[locale]}
+								</p>
+							</div>
+						</article>
+					);
+				})}
 			</div>
 		</SectionShell>
 	);

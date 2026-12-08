@@ -20,30 +20,17 @@ export function TopicsSection() {
 			</div>
 
 			<div className="mt-16 grid gap-px border border-base-content/10 bg-base-content/10 sm:grid-cols-2">
-				{copy.topics.items.map((item, index) => (
+				{copy.topics.items.map((item) => (
 					<article
 						key={item.number}
-						className={`topic-card group relative min-h-64 overflow-hidden bg-base-100 p-7 transition-colors duration-500 hover:bg-base-200 md:min-h-72 md:p-10 ${
-							index === 0 ? 'sm:col-span-2' : ''
-						}`}
+						className="topic-card bg-base-100 p-7 transition-colors duration-300 hover:bg-base-200 md:p-10"
 					>
-						<span className="text-[11px] tracking-[0.25em] text-primary">
-							{item.number}
-						</span>
-						<span
-							aria-hidden="true"
-							className="pointer-events-none absolute right-6 top-2 font-serif text-[8rem] leading-none text-primary/[0.045] transition-transform duration-700 group-hover:translate-x-[-0.5rem] group-hover:translate-y-2 md:text-[10rem]"
-						>
-							{item.number}
-						</span>
-						<div className="relative mt-12 max-w-md">
-							<h3 className="font-serif text-4xl tracking-tight md:text-5xl">
-								{item.title[locale]}
-							</h3>
-							<p className="mt-4 max-w-sm text-sm leading-relaxed text-base-content/60 md:text-base">
-								{item.detail[locale]}
-							</p>
-						</div>
+						<h3 className="font-serif text-3xl tracking-tight md:text-4xl">
+							{item.title[locale]}
+						</h3>
+						<p className="mt-3 max-w-md text-sm leading-relaxed text-base-content/60 md:text-base">
+							{item.detail[locale]}
+						</p>
 					</article>
 				))}
 			</div>

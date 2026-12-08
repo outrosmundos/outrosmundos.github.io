@@ -27,6 +27,15 @@ export function AboutSection() {
 					</div>
 				</div>
 			</div>
+			<ol className="mt-16 grid border border-base-content/10 md:grid-cols-3 md:divide-x md:divide-y-0 divide-y divide-base-content/10">
+				{copy.about.pillars.map((pillar, index) => (
+					<li key={pillar.pt} className="px-6 py-7 md:px-8">
+						<span className="text-[11px] tracking-[0.22em] text-primary">0{index + 1}</span>
+						<h3 className="mt-3 font-serif text-2xl">{pillar[locale]}</h3>
+						<p className="mt-2 text-sm leading-relaxed text-base-content/60">{pillar.detail[locale]}</p>
+					</li>
+				))}
+			</ol>
 		</SectionShell>
 	);
 }

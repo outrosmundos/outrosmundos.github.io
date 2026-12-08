@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import logo from '#/assets/logo.svg';
 import { copy } from '#/features/landing/copy';
 import { useLocale } from '#/features/landing/locale';
 
@@ -16,9 +17,7 @@ export function SiteHeader() {
 		<header className="fixed inset-x-0 top-0 z-50 border-b border-base-content/10 bg-base-100/85 backdrop-blur-md">
 			<div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-6">
 				<a href="#top" className="flex items-center gap-3">
-					<span className="grid h-8 w-8 place-items-center border border-primary/50 font-serif text-lg text-primary">
-						O
-					</span>
+					<img src={logo} alt="" className="h-9 w-11 rounded-sm object-contain" />
 					<span className="leading-none">
 						<span className="block font-serif text-lg tracking-tight">
 							Outros Mundos
